@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Biryani Robot 🤖</title>
+  <link rel="shortcut icon" href="{{ url_for('static', filename='favicon.ico') }}" type="image/x-icon">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <div class="robot">
+    <h1>🤖 Biryani Bot</h1>
+    <select id="order">
+      <option value="chicken">Chicken</option>
+      <option value="mutton">Mutton</option>
+      <option value="veg">Veg</option>
+    </select>
+    <button id="send">Order Biryani</button>
+    <div id="status"></div>
+  </div>
+  <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
+
+
